@@ -57,13 +57,13 @@
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
-      "filename": "ps5upload-13.1.42.elf",
-      "version": "13.1.42",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.42/ps5upload-13.1.42.elf",
+      "filename": "ps5upload-13.1.44.elf",
+      "version": "13.1.44",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.44/ps5upload-13.1.44.elf",
       "author": "phantomptr",
       "source": "https://github.com/phantomptr/ps5upload",
-      "last_update": "2026-12-18",
-      "checksum": "c093d6782ae4cb35e8c03343389bd10a83bddae0cf727ced110a6478ffa21b31",
+      "last_update": "2026-12-19",
+      "checksum": "2c3a1c49a16b88475a3eeb3f448a7b9547f493c0d1db16e91b374a7b46ae092f",
       "details_url": "https://raw.githubusercontent.com/phantomptr/ps5upload/main/README.md"
     },
     {
